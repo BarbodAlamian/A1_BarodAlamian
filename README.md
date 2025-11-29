@@ -19,14 +19,23 @@ A responsive personal website built with pure HTML and CSS for the WebGIS course
 
 ## 📁 Website Structure
 ```
-📁 personal-website/
-├── 📄 index.html          # Homepage
-├── 🎨 style.css           # Main stylesheet
-└── 📁 pages/
-    ├── about.html         # About Me page
-    ├── projects.html      # GIS Projects showcase
-    ├── blog.html          # Blog/Articles
-    └── contact.html       # Contact form
+📁 A1_BarodAlamian/
+├── 📄 index.html # Homepage
+├── 🎨 style.css # Main stylesheet
+├── 📄 README.md # Project documentation
+├── 📁 assets/ # Resource files
+│ ├── 📄 resume.pdf # Resume
+│ ├── 🖼️ profile.jpg # Profile image
+│ └── 📄 عالمیان_ژئوماتیک.pdf # Research paper
+└── 📁 pages/ # Additional pages
+├── 🎨 about.css # About page styles
+├── 📄 about.html # About Me page
+├── 🎨 projects.css # Projects page styles
+├── 📄 projects.html # GIS Projects showcase
+├── 🎨 blog.css # Blog page styles
+├── 📄 blog.html # Blog/Articles
+├── 🎨 contact.css # Contact page styles
+└── 📄 contact.html # Contact form
 ```
 
 ## 🛠 Technologies Used
@@ -38,29 +47,29 @@ A responsive personal website built with pure HTML and CSS for the WebGIS course
 ## 🎯 Pages Description
 
 ### 🏠 Homepage (`index.html`)
-- Personal introduction
-- Skills and specialties
-- Call-to-action sections
+- Personal introduction and welcome
+- Skills and specialties in GIS
+- Call-to-action sections with green theme
 
 ### 👤 About Me (`pages/about.html`)
-- Educational background
-- Skills and competencies
-- Professional interests
+- Educational background at KNTU
+- Technical skills (WebGIS, Python, JavaScript)
+- Professional profile with image
 
 ### 🗺️ Projects (`pages/projects.html`)
-- GIS project portfolio
-- WebGIS applications
-- Academic projects
+- WebGIS development projects
+- Geospatial analysis examples
+- Academic research projects
 
 ### 📚 Blog (`pages/blog.html`)
+- Research paper on flood risk assessment
 - Technical articles about WebGIS
-- Tutorials and guides
-- Industry insights
+- GIS tutorials and guides
 
 ### 📞 Contact (`pages/contact.html`)
-- Contact information
-- Social media links
-- Contact form
+- Contact information and social links
+- Interactive contact form
+- Professional networking links
 
 ## 🎨 Design Specifications
 - **Color Scheme:** Green palette (professional and fresh)
@@ -102,8 +111,13 @@ A responsive personal website built with pure HTML and CSS for the WebGIS course
 - [x] GitHub repository
 - [x] README documentation
 - [x] AI tools comparison
-- [x] Video demonstration
+- [ ] Video demonstration
 - [x] Proper Git commits
+- [x] Professional design
+- [x] Personal content integration
+
+## 🌐 Live Demo
+[View Live Website](https://barbodalamian.github.io/A1_BarodAlamian/)
 
 ## 🎥 Video Demonstration
 [Link to 1-minute video demonstration will be added here]
