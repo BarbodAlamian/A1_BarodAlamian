@@ -105,3 +105,44 @@
         grid-template-columns: 1fr;
     }
 }
+/* استایل‌های عکس پروفایل مستطیل عمودی */
+.profile-image {
+    width: 280px;
+    height: 370px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 5px solid var(--primary-green);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+/* رسپانسیو برای عکس مستطیل */
+@media (max-width: 768px) {
+    .profile-image {
+        width: 220px;
+        height: 290px;
+    }
+    
+    .avatar-placeholder {
+        width: 220px;
+        height: 290px;
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-image {
+        width: 180px;
+        height: 240px;
+    }
+    
+    .avatar-placeholder {
+        width: 180px;
+        height: 240px;
+        font-size: 1.8rem;
+    }
+}
