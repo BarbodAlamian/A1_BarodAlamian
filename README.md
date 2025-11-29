@@ -120,7 +120,7 @@ A responsive personal website built with pure HTML and CSS for the WebGIS course
 [View Live Website](https://barbodalamian.github.io/A1_BarodAlamian/)
 
 ## 🎥 Video Demonstration
-[📺 مشاهده ویدیوی دمو](./assets/videos/website.mp4)
+[📺 مشاهده ویدیوی دمو](https://github.com/BarbodAlamian/A1_BarodAlamian/blob/main/website.mp4)
 
 ## 📞 Contact Information
 - **Student:** Barbod Alamian
